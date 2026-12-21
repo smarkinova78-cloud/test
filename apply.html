@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка партнёра — Samurai Cash</title>
+  <meta name="description" content="Форма заявки на сотрудничество с партнёрской программой Samurai Cash.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-title="metaTitleApply" data-desc="metaDescApply">
+  <a class="skip" href="#main" data-i18n="skip">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">侍</span>
+        <span>
+          <span class="brand-name">Samurai Cash</span>
+          <span class="brand-sub" data-i18n="brandSub">Affiliate program</span>
+        </span>
+      </a>
+      <nav class="nav" data-nav aria-label="Основная навигация">
+        <a href="index.html" data-i18n="navHome">Главная</a>
+        <a href="terms.html" data-i18n="navTerms">Условия</a>
+        <a href="how-it-works.html" data-i18n="navHow">Как это работает</a>
+        <a href="faq.html" data-i18n="navFaq">FAQ</a>
+        <a href="apply.html" data-i18n="navApply">Заявка</a>
+        <a href="contacts.html" data-i18n="navContacts">Контакты</a>
+      </nav>
+      <div class="header-tools">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="ru" aria-pressed="true" data-i18n-aria="langRu">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false" data-i18n-aria="langEn">EN</button>
+        </div>
+        <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" data-i18n-aria="menuOpen" aria-label="Открыть меню">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker" data-i18n="applyKicker">Подключение</p>
+        <h1 data-i18n="applyTitle">Заявка партнёра</h1>
+        <p class="lead" data-i18n="applyLead">Форма для вебмастеров. Проверка проходит в браузере. После успешной отправки вы увидите подтверждение, без создания аккаунта.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <form class="form" id="partner-form" novalidate>
+          <div class="field">
+            <label for="fullName" data-i18n="applyName">Имя или название команды</label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" required>
+            <div class="error" id="fullName-error"></div>
+          </div>
+          <div class="field">
+            <label for="email" data-i18n="applyEmail">Рабочий email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <div class="error" id="email-error"></div>
+          </div>
+          <div class="field">
+            <label for="messenger" data-i18n="applyMessenger">Telegram или другой мессенджер</label>
+            <input id="messenger" name="messenger" type="text" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="site" data-i18n="applySite">Площадка или источник трафика</label>
+            <input id="site" name="site" type="text" required>
+            <div class="error" id="site-error"></div>
+          </div>
+          <div class="field">
+            <label for="trafficType" data-i18n="applyType">Тип трафика</label>
+            <select id="trafficType" name="trafficType" required>
+              <option value="" data-i18n="applyTypePlaceholder">Выберите тип</option>
+              <option value="seo" data-i18n="applyTypeSeo">SEO / контент</option>
+              <option value="ppc" data-i18n="applyTypePpc">Контекст / медиабаинг</option>
+              <option value="social" data-i18n="applyTypeSocial">Социальные сети</option>
+              <option value="other" data-i18n="applyTypeOther">Другое</option>
+            </select>
+            <div class="error" id="trafficType-error"></div>
+          </div>
+          <div class="field">
+            <label for="geo" data-i18n="applyGeo">Основные GEO</label>
+            <input id="geo" name="geo" type="text" required>
+            <div class="error" id="geo-error"></div>
+          </div>
+          <div class="field">
+            <label for="volume" data-i18n="applyVolume">Оценка трафика в месяц</label>
+            <input id="volume" name="volume" type="text">
+          </div>
+          <div class="field">
+            <label for="model" data-i18n="applyModel">Интересующая модель</label>
+            <select id="model" name="model">
+              <option value="" data-i18n="applyModelAny">Пока не выбрана</option>
+              <option value="revshare">RevShare</option>
+              <option value="cpa">CPA</option>
+              <option value="hybrid" data-i18n="termsHybName">Гибрид</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="about" data-i18n="applyAbout">Коротко о трафике</label>
+            <textarea id="about" name="about" required></textarea>
+            <div class="hint" data-i18n="applyAboutHint">Минимум 20 символов. Без обещаний игрокам и без персональных данных третьих лиц.</div>
+            <div class="error" id="about-error"></div>
+          </div>
+          <div class="field">
+            <label class="check">
+              <input id="consent" name="consent" type="checkbox" required>
+              <span data-i18n="applyConsent">Мне есть 18 лет. Я подаю заявку как аффилиат или вебмастер и понимаю, что азартные игры связаны с риском.</span>
+            </label>
+            <div class="error" id="consent-error"></div>
+          </div>
+          <button class="btn" type="submit" data-i18n="applySubmit">Отправить заявку</button>
+        </form>
+
+        <div class="form-status" id="form-status" role="status" aria-live="polite">
+          <h2 data-i18n="applySuccessTitle">Заявка принята в браузере</h2>
+          <p class="muted" data-i18n="applySuccessText">Поля заполнены корректно. Это подтверждение на сайте: сервера нет, поэтому заявка никуда не отправлена. Когда появится рабочий канал, менеджер сможет связаться по указанному email.</p>
+          <div class="inline-actions">
+            <button class="btn btn-ghost" type="button" id="form-again" data-i18n="applyAgain">Заполнить ещё раз</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="age" aria-hidden="true">18+</div>
+        <p data-i18n="footerAge">Материалы программы предназначены для лиц старше 18 лет.</p>
+        <p data-i18n="footerRg">Ответственная игра: азартные игры связаны с риском потери денег. Если игра перестаёт быть развлечением, обратитесь за помощью к близким или в местную службу поддержки.</p>
+        <p data-i18n="footerDisc">Samurai Cash — партнёрская программа для аффилиатов и вебмастеров. Сайт не принимает ставки и не обслуживает игроков. Участие в азартных играх связано с финансовым риском.</p>
+      </div>
+      <div>
+        <div class="footer-links">
+          <a href="index.html" data-i18n="navHome">Главная</a>
+          <a href="terms.html" data-i18n="navTerms">Условия</a>
+          <a href="how-it-works.html" data-i18n="navHow">Как это работает</a>
+          <a href="faq.html" data-i18n="navFaq">FAQ</a>
+          <a href="apply.html" data-i18n="navApply">Заявка</a>
+          <a href="contacts.html" data-i18n="navContacts">Контакты</a>
+        </div>
+        <p data-i18n="footerCopy">© Samurai Cash. Демонстрационный сайт партнёрской программы.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
