@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { siteConfig } from "@/lib/config";
 import type { Locale } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 
@@ -21,11 +20,6 @@ export function Footer({ locale }: { locale: Locale }) {
           <Link href={`/${locale}/responsible-gambling`}>{c.footerRg}</Link>
           <Link href={`/${locale}/contact`}>{c.footerContact}</Link>
         </nav>
-        {!siteConfig.analyticsSrc ? (
-          <p className="text-xs text-steel md:col-span-2" data-placeholder="analytics">
-            {c.analyticsOff}
-          </p>
-        ) : null}
       </div>
     </footer>
   );
