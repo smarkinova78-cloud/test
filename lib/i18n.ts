@@ -46,7 +46,7 @@ export const copy = {
       "Monday or Sunday. A regular working day or a public holiday. Samurai Cash processes automatic payouts every day.",
     payoutsFacts: ["365 days a year.", "Minimum payout: $30.", "Payment currency: USDT."],
     days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
-    payoutDay: "Payout",
+    payoutDay: "Paid",
     referralTitle: "Your Network. Your Additional Revenue.",
     referralLead:
       "Refer professional affiliates to Samurai Cash and receive 5% of their earnings under the referral program terms.",
@@ -132,7 +132,7 @@ export const copy = {
       "Понедельник или воскресенье. Рабочий день или праздник. Samurai Cash производит автоматические выплаты каждый день.",
     payoutsFacts: ["365 дней в году.", "Минимальная выплата — $30.", "Валюта выплат — USDT."],
     days: ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
-    payoutDay: "Выплата",
+    payoutDay: "Оплачено",
     referralTitle: "Твои контакты. Твой дополнительный доход.",
     referralLead:
       "Приглашай вебмастеров в Samurai Cash и получай 5% от их партнёрского дохода согласно условиям реферальной программы.",

@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarDays, Percent, Wallet } from "lucide-react";
+import { ArrowRight, Check, Percent, Wallet } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { managerHref } from "@/lib/config";
 import type { Locale } from "@/lib/i18n";
@@ -29,10 +29,14 @@ export function Landing({ locale }: { locale: Locale }) {
             <p className="text-xs tracking-[0.2em] text-steel">USDT</p>
             <p className="mt-4 text-4xl font-semibold">60–80%</p>
             <p className="mt-2 text-steel">Revenue Share</p>
-            <div className="mt-8 grid grid-cols-7 gap-1">
+            <div className="mt-8 grid gap-1">
               {c.days.map((day) => (
-                <div key={day} className="border border-samurai/40 bg-samurai/10 py-2 text-center text-xs">
-                  {day}
+                <div key={day} className="flex items-center justify-between border border-samurai/40 bg-samurai/10 px-3 py-1.5 text-xs">
+                  <span>{day}</span>
+                  <span className="inline-flex items-center gap-1 text-paper">
+                    <Check className="text-samurai" size={12} aria-hidden="true" />
+                    {c.payoutDay}
+                  </span>
                 </div>
               ))}
             </div>
@@ -82,9 +86,9 @@ export function Landing({ locale }: { locale: Locale }) {
         <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
           {c.days.map((day) => (
             <div key={day} className="border border-white/10 p-4 text-center">
-              <CalendarDays className="mx-auto text-samurai" size={18} />
+              <Check className="mx-auto text-samurai" size={18} aria-hidden="true" />
               <p className="mt-3 font-semibold">{day}</p>
-              <p className="mt-1 text-xs uppercase tracking-widest text-samurai">{c.payoutDay}</p>
+              <p className="mt-1 text-xs text-paper">{c.payoutDay}</p>
             </div>
           ))}
         </div>
