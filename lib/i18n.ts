@@ -22,7 +22,7 @@ export const copy = {
     menuOpen: "Open menu",
     menuClose: "Close menu",
     heroKicker: "PREMIUM IGAMING AFFILIATE PROGRAM",
-    heroTitle: "Your Traffic.\nYour Money.\nEvery Day.",
+    heroTitle: "Your Traffic.\nYour Money.\nEvery Day is Payday.",
     heroLead:
       "60–80% Revenue Share. Automatic daily USDT payouts. Seven days a week, including weekends and public holidays.",
     ctaPartner: "Become a Partner",
