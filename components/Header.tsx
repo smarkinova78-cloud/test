@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
-import { siteConfig } from "@/lib/config";
 import type { Locale } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 
@@ -15,8 +14,6 @@ export function Header({ locale }: { locale: Locale }) {
   const pathname = usePathname() || `/${locale}`;
   const other = locale === "en" ? "ru" : "en";
   const switched = pathname.replace(`/${locale}`, `/${other}`);
-  const signupHref = siteConfig.registerUrl || `/${locale}/register`;
-  const loginHref = siteConfig.loginUrl || `/${locale}/login`;
   const links = [
     [`/${locale}#benefits`, c.navBenefits],
     [`/${locale}#payouts`, c.navPayouts],
@@ -48,12 +45,6 @@ export function Header({ locale }: { locale: Locale }) {
               {other === "en" ? c.langEn : c.langRu}
             </Link>
           </div>
-          <a href={loginHref} className="hidden text-sm text-steel hover:text-paper sm:inline">
-            {c.navLogin}
-          </a>
-          <a href={signupHref} className="hidden bg-samurai px-3 py-2 text-sm font-semibold text-paper sm:inline">
-            {c.navSignup}
-          </a>
           <button
             type="button"
             className="border border-white/15 p-2 lg:hidden"
@@ -73,10 +64,6 @@ export function Header({ locale }: { locale: Locale }) {
                 {label}
               </a>
             ))}
-            <a href={loginHref}>{c.navLogin}</a>
-            <a href={signupHref} className="bg-samurai px-3 py-2 text-center font-semibold">
-              {c.navSignup}
-            </a>
           </div>
         </nav>
       ) : null}

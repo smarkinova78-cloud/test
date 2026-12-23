@@ -1,14 +1,12 @@
-import Link from "next/link";
 import { ArrowRight, CalendarDays, Percent, Wallet } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
-import { siteConfig } from "@/lib/config";
+import { managerHref } from "@/lib/config";
 import type { Locale } from "@/lib/i18n";
 import { t } from "@/lib/i18n";
 
 export function Landing({ locale }: { locale: Locale }) {
   const c = t(locale);
-  const partnerHref = siteConfig.registerUrl || `/${locale}/register`;
-  const managerHref = siteConfig.telegram || `/${locale}/contact`;
+  const contactHref = managerHref(locale);
 
   return (
     <main>
@@ -21,12 +19,9 @@ export function Landing({ locale }: { locale: Locale }) {
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-steel">{c.heroLead}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href={partnerHref} className="inline-flex items-center gap-2 bg-samurai px-5 py-3 font-semibold">
-                {c.ctaPartner}
-                <ArrowRight size={16} />
-              </a>
-              <a href={managerHref} className="border border-white/20 px-5 py-3 font-semibold">
+              <a href={contactHref} className="inline-flex items-center gap-2 bg-samurai px-5 py-3 font-semibold">
                 {c.ctaManager}
+                <ArrowRight size={16} />
               </a>
             </div>
           </div>
@@ -101,10 +96,10 @@ export function Landing({ locale }: { locale: Locale }) {
             <Percent className="text-samurai" />
             <h2 className="mt-4 text-4xl font-semibold tracking-tight">{c.referralTitle}</h2>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-steel">{c.referralLead}</p>
-            <Link href={`/${locale}/register`} className="mt-8 inline-flex items-center gap-2 border border-white/20 px-5 py-3 font-semibold">
+            <a href={contactHref} className="mt-8 inline-flex items-center gap-2 border border-white/20 px-5 py-3 font-semibold">
               {c.referralCta}
               <ArrowRight size={16} />
-            </Link>
+            </a>
           </Reveal>
         </div>
       </section>
@@ -114,7 +109,7 @@ export function Landing({ locale }: { locale: Locale }) {
           <h2 className="text-4xl font-semibold tracking-tight">{c.geoTitle}</h2>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-steel">{c.geoLead}</p>
           <p className="mt-4 text-paper">{c.geoNote}</p>
-          <a href={managerHref} className="mt-8 inline-flex bg-samurai px-5 py-3 font-semibold">
+          <a href={contactHref} className="mt-8 inline-flex bg-samurai px-5 py-3 font-semibold">
             {c.geoCta}
           </a>
         </Reveal>
@@ -152,10 +147,7 @@ export function Landing({ locale }: { locale: Locale }) {
           <p className="text-sm tracking-[0.28em] text-samurai">{c.finalTitle}</p>
           <h2 className="mt-4 text-4xl font-semibold md:text-6xl">{c.finalLead}</h2>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <a href={partnerHref} className="bg-samurai px-5 py-3 font-semibold">
-              {c.ctaPartner}
-            </a>
-            <a href={managerHref} className="border border-white/20 px-5 py-3 font-semibold">
+            <a href={contactHref} className="bg-samurai px-5 py-3 font-semibold">
               {c.ctaManager}
             </a>
           </div>

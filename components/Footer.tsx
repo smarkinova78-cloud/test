@@ -5,7 +5,6 @@ import { t } from "@/lib/i18n";
 
 export function Footer({ locale }: { locale: Locale }) {
   const c = t(locale);
-  const loginHref = siteConfig.loginUrl || `/${locale}/login`;
   return (
     <footer className="border-t border-white/10">
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 md:grid-cols-[1fr_1.2fr]">
@@ -21,7 +20,6 @@ export function Footer({ locale }: { locale: Locale }) {
           <Link href={`/${locale}/privacy`}>{c.footerPrivacy}</Link>
           <Link href={`/${locale}/responsible-gambling`}>{c.footerRg}</Link>
           <Link href={`/${locale}/contact`}>{c.footerContact}</Link>
-          <a href={loginHref}>{c.footerLogin}</a>
         </nav>
         {!siteConfig.analyticsSrc ? (
           <p className="text-xs text-steel md:col-span-2" data-placeholder="analytics">

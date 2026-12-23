@@ -2,6 +2,8 @@
 
 Bilingual affiliate site for Samurai Cash. English is the default language. Russian is available at `/ru`.
 
+Visitors contact the affiliate manager on Telegram. The manager registers the partner. The site has no visitor login or registration form.
+
 ## Run
 
 ```bash
@@ -20,15 +22,10 @@ npm start
 
 ## Configuration
 
-Copy `.env.example` and leave values empty to keep placeholders:
+Copy `.env.example` and set:
 
-- `NEXT_PUBLIC_AFFILIATE_REGISTER_URL`
-- `NEXT_PUBLIC_AFFILIATE_LOGIN_URL`
-- `NEXT_PUBLIC_TELEGRAM_MANAGER`
-- `NEXT_PUBLIC_ANALYTICS_SRC`
-- `REGISTRATION_BACKEND_URL`
-
-If the registration backend is unset, the form shows a not-connected error. A success state appears only when that backend confirms the application.
+- `NEXT_PUBLIC_TELEGRAM_MANAGER` — Telegram link for the affiliate manager. If empty, contact actions say that Telegram is not connected.
+- `NEXT_PUBLIC_ANALYTICS_SRC` — optional analytics script URL.
 
 ## Commercial terms on the site
 
