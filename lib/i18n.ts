@@ -86,7 +86,6 @@ export const copy = {
     cooperation:
       "Cooperation is subject to approved jurisdictions, applicable regulations and affiliate terms.",
     contactTitle: "Contact",
-    contactPlaceholder: "Telegram is not connected.",
     contactReady: "Contact the affiliate manager on Telegram.",
     legalPending: "This document is not published yet. No company details have been added.",
     backHome: "Back to Samurai Cash",
@@ -171,7 +170,6 @@ export const copy = {
     cooperation:
       "Сотрудничество возможно в согласованных юрисдикциях, с учётом применимого законодательства и условий партнёрской программы.",
     contactTitle: "Контакты",
-    contactPlaceholder: "Telegram не подключён.",
     contactReady: "Свяжитесь с affiliate-менеджером в Telegram.",
     legalPending: "Этот документ ещё не опубликован. Реквизиты компании не добавлены.",
     backHome: "На главную Samurai Cash",

@@ -1,8 +1,9 @@
 export const siteConfig = {
-  telegram: process.env.NEXT_PUBLIC_TELEGRAM_MANAGER?.trim() || "",
+  telegram: "https://t.me/MonetSupport",
+  telegramHandle: "@MonetSupport",
   analyticsSrc: process.env.NEXT_PUBLIC_ANALYTICS_SRC?.trim() || "",
 };
 
-export function managerHref(locale: string) {
-  return siteConfig.telegram || `/${locale}/contact`;
+export function managerHref() {
+  return siteConfig.telegram;
 }

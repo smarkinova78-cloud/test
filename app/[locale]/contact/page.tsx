@@ -16,18 +16,12 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
   return (
     <main className="mx-auto max-w-3xl px-5 py-16">
       <h1 className="text-4xl font-semibold">{c.contactTitle}</h1>
-      {siteConfig.telegram ? (
-        <p className="mt-6">
-          {c.contactReady}{" "}
-          <a className="text-samurai" href={siteConfig.telegram}>
-            Telegram
-          </a>
-        </p>
-      ) : (
-        <p className="mt-6 border border-samurai/40 bg-samurai/10 px-4 py-4" data-placeholder="telegram">
-          {c.contactPlaceholder}
-        </p>
-      )}
+      <p className="mt-6">
+        {c.contactReady}{" "}
+        <a className="text-samurai" href={siteConfig.telegram}>
+          {siteConfig.telegramHandle}
+        </a>
+      </p>
     </main>
   );
 }

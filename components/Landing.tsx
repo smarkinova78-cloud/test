@@ -6,7 +6,7 @@ import { t } from "@/lib/i18n";
 
 export function Landing({ locale }: { locale: Locale }) {
   const c = t(locale);
-  const contactHref = managerHref(locale);
+  const contactHref = managerHref();
 
   return (
     <main>
