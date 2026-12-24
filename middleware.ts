@@ -16,6 +16,13 @@ export function middleware(request: NextRequest) {
   if (pathname === "/") {
     const saved = request.cookies.get(COOKIE)?.value;
     const locale = saved === "ru" ? "ru" : "en";
+    const forwardedHost = request.headers.get("x-forwarded-host")?.split(",")[0]?.trim();
+    const host = forwardedHost || request.headers.get("host") || "";
+    const publicHost = host && !host.startsWith("localhost") && !host.startsWith("127.");
+    if (publicHost) {
+      const proto = request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim() || "https";
+      return NextResponse.redirect(`${proto}://${host}/${locale}`);
+    }
     const url = request.nextUrl.clone();
     url.pathname = `/${locale}`;
     return NextResponse.redirect(url);
